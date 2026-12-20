@@ -30,7 +30,7 @@ Projeto desenvolvido para praticar desenvolvimento web e JavaScript, explorando 
 
 ## Acesso
 
-[Visualizar projeto](https://joaodobaile011.github.io/totota/)
+[Visualizar projeto](https://joaobrandao-dev.github.io/totota/)
 
 ## Estrutura
 
